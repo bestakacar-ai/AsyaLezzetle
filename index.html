@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Asya Kültürü Yemekleri</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <style>
+    :root { --red: #D7000F; --pink: #FF9BC1; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Playfair Display', serif;
+      background: #000;
+      color: #fff;
+      min-height: 100vh;
+      overflow-x: hidden;
+    }
+    header { text-align: center; padding: 40px 20px 20px; }
+    header h1 { font-size: 46px; color: var(--red); text-shadow: 0 6px 18px rgba(0,0,0,0.7); }
+    .red-line { height: 4px; background: linear-gradient(90deg, var(--red), var(--pink)); width: 100%; box-shadow: 0 6px 20px rgba(215,0,15,0.18); margin-bottom: 20px; }
+    .container { max-width: 1250px; margin: 0 auto 80px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 22px; padding: 0 18px; }
+    .food-card { position: relative; border-radius: 16px; overflow: hidden; border: 2px solid rgba(255,215,0,0.15); background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01)); box-shadow: 0 6px 30px rgba(0,0,0,0.6); cursor: pointer; display: flex; flex-direction: column; align-items: center; justify-content: flex-end; padding: 12px; backdrop-filter: blur(2px); transition: transform 0.3s ease, box-shadow 0.3s ease; }
+    .food-card:hover { transform: translateY(-6px) scale(1.03); box-shadow: 0 18px 50px rgba(215,0,15,0.25), inset 0 0 40px rgba(255,105,180,0.04); z-index: 5; }
+    .food-card img { width: 100%; height: 180px; object-fit: cover; border-radius: 16px; z-index: 0; }
+    .card-inner { width: 100%; display: flex; justify-content: space-between; align-items: center; margin-top: 8px; }
+    .food-title { font-size: 18px; color: #fff; text-shadow: 0 4px 18px rgba(0,0,0,0.8); font-weight: 700; }
+    .food-sub { font-size: 12px; opacity: 0.85; color: #ffd; }
+    .qr-placeholder { width: 40px; height: 40px; border-radius: 8px; background: #fff; display: flex; align-items: center; justify-content: center; flex: 0 0 40px; box-shadow: 0 6px 18px rgba(0,0,0,0.45); }
+    .qr-placeholder small { font-size: 10px; color:#333; text-align:center; }
+    .accordion { background-color: rgba(215,0,15,0.8); color: #fff; cursor: pointer; padding: 8px 12px; width: 100%; text-align: left; border: none; border-radius: 8px; outline: none; font-size: 14px; margin-top: 6px; transition: background 0.3s; }
+    .accordion:hover { background-color: rgba(215,0,15,1); }
+    .panel { display: none; background-color: rgba(0,0,0,0.85); color: #fff; padding: 10px 12px; font-size: 13px; border-radius: 8px; margin-top: 4px; }
+    @media(max-width:1100px) { .container { grid-template-columns: repeat(3,1fr); } }
+    @media(max-width:820px) { .container { grid-template-columns: repeat(2,1fr); } }
+    @media(max-width:480px) { .container { grid-template-columns: repeat(1,1fr); } header h1 { font-size: 32px } .food-card img { height: 150px; } }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>ASYA KÜLTÜRÜ YEMEKLERİ</h1>
+</header>
+<div class="red-line"></div>
+
+<main class="container">
+
+<!-- 1. Wonton Çorbası -->
+<div class="food-card">
+  <img src="https://i.ibb.co/n8jcKHCf/n8jcKHCf.jpg" alt="Wonton Çorbası">
+  <div class="card-inner"><div><p class="food-title">Wonton Çorbası</p><p class="food-sub">Çin / Çorba</p></div><div class="qr-placeholder"><small>QR</small></div></div>
+  <button class="accordion">Yemeğin Kültürü</button>
+  <div class="panel">Wonton çorbası, Çin mutfağının binlerce yıllık geleneğine sahip klasik çorbasıdır. İnce açılmış hamurun içine kıyma, karides veya sebze doldurulur ve hafif, aromatik bir et suyu içinde pişirilir. Guangdong ve Şanghay gibi bölgelerde özellikle popülerdir.</div>
+</div>
+
+<!-- 2. Tom Yum Çorbası -->
+<div class="food-card">
+  <img src="https://i.ibb.co/1fjjHsrD/1fjjHsrD.jpg" alt="Tom Yum Çorbası">
+  <div class="card-inner"><div><p class="food-title">Tom Yum Çorbası</p><p class="food-sub">Tayland / Ekşi-Baharatlı</p></div><div class="qr-placeholder"><small>QR</small></div></div>
+  <button class="accordion">Yemeğin Kültürü</button>
+  <div class="panel">Tayland’ın ikonik çorbası Tom Yum, ekşi ve acı tatların bir araya geldiği bir lezzettir. Karides veya tavukla hazırlanır ve limon otu, galangal, kaffir lime yaprağı, acı biber ve lime suyu ile aromalandırılır.</div>
+</div>
+
+<!-- 3. Miso Çorbası -->
+<div class="food-card">
+  <img src="https://i.ibb.co/JRH3hLyd/JRH3hLyd.jpg" alt="Miso Çorbası">
+  <div class="card-inner"><div><p class="food-title">Miso Çorbası</p><p class="food-sub">Japonya / Hafif</p></div><div class="qr-placeholder"><small>QR</small></div></div>
+  <button class="accordion">Yemeğin Kültürü</button>
+  <div class="panel">Miso çorbası, Japon sofralarının en bilinen yemeklerinden biridir. Temel malzemesi fermente soya fasulyesi ezmesi olan miso’dur. Genellikle dashi adı verilen balık veya sebze suyunda hazırlanır ve içine tofu, deniz yosunu ve yeşil soğan eklenir.</div>
+</div>
+
+<!-- 4. Ramen -->
+<div class="food-card">
+  <img src="https://i.ibb.co/VckqqSSV/VckqqSSV.jpg" alt="Ramen">
+  <div class="card-inner"><div><p class="food-title">Ramen</p><p class="food-sub">Japonya / Noodle</p></div><div class="qr-placeholder"><small>QR</small></div></div>
+  <button class="accordion">Yemeğin Kültürü</button>
+  <div class="panel">Ramen, Çin’den Japonya’ya geçen ve Japon mutfağına uyarlanmış erişte çorbasıdır. 19. yüzyılda Çinli göçmenler sayesinde Japonya’ya gelmiş ve Tonkotsu, Shoyu ve Miso gibi farklı çeşitleri ortaya çıkmıştır.</div>
+</div>
+
+<!-- 5. Acılı Tteokbokki -->
+<div class="food-card">
+  <img src="https://i.ibb.co/RpYjTmjb/RpYjTmjb.jpg" alt="Tteokbokki">
+  <div class="card-inner"><div><p class="food-title">Acılı Tteokbokki</p><p class="food-sub">Kore / Sokak</p></div><div class="qr-placeholder"><small>QR</small></div></div>
+  <button class="accordion">Yemeğin Kültürü</button>
+  <div class="panel">Tteokbokki, Kore’nin en popüler sokak yemeklerinden biridir. Temel malzemesi pirinç keki (tteok) olup, acılı kırmızı biber sosu (gochujang) ile hazırlanır. Genellikle balık kekleri, sebzeler ve bazen yumurta da eklenir.</div>
+</div>
+
+<!-- 6. Çin Eriştesi (Noodle) -->
+<div class="food-card">
+  <img src="https://i.ibb.co/bjJCqjFx/bjJCqjFx.jpg" alt="Dumpling">
+  <div class="card-inner"><div><p class="food-title">Çin Eriştesi</p><p class="food-sub">Çin / Noodle</p></div><div class="qr-placeholder"><small>QR</small></div></div>
+  <button class="accordion">Yemeğin Kültürü</button>
+  <div class="panel">Çin erişteleri, binlerce yıllık geçmişe sahip olup, Çin mutfağının temel taşlarındandır. Buğday veya pirinç unundan yapılan erişteler, bölgelere göre farklı şekil ve kalınlıklarda hazırlanır. Kuzeyde kalın, güneyde ince pirinç erişteleri yaygındır.</div>
+</div>
+
+<!-- 7. Bibimbap -->
+<div class="food-card">
+  <img src="https://i.ibb.co/LzmJ65p9/LzmJ65p9.jpg" alt="Bibimbap">
+  <div class="card-inner"><div><p class="food-title">Bibimbap</p><p class="food-sub">Kore / Karışık</p></div><div class="qr-placeholder"><small>QR</small></div></div>
+  <button class="accordion">Yemeğin Kültürü</button>
+  <div class="panel">Bibimbap, Kore mutfağının simgesi olan “karışık pilav” yemeğidir. Pirinç, çeşitli sebzeler, yumurta ve bazen et bir araya getirilir ve gochujang sosu ile tatlandırılır.</div>
+</div>
+
+<!-- 8. Spring Rolls -->
+<div class="food-card">
+  <img src="https://i.ibb.co/8n5VhMV7/8n5VhMV7.jpg" alt="Spring Rolls">
+  <div class="card-inner"><div><p class="food-title">Spring Rolls</p><p class="food-sub">Çin / Atıştırmalık</p></div><div class="qr-placeholder"><small>QR</small></div></div>
+  <button class="accordion">Yemeğin Kültürü</button>
+  <div class="panel">Spring rolls, ince hamura sarılmış sebze veya et dolmalarından oluşur. Bahar aylarında hazırlanır ve Çin’in farklı bölgelerinde farklı iç harçlarla servis edilir.</div>
+</div>
+
+<!-- 9. Dumpling -->
+<div class="food-card">
+  <img src="https://i.ibb.co/bjJCqjFx/bjJCqjFx.jpg" alt="Dumpling">
+  <div class="card-inner"><div><p class="food-title">Dumpling</p><p class="food-sub">Çin/Kore / Mantı</p></div><div class="qr-placeholder"><small>QR</small></div></div>
+  <button class="accordion">Yemeğin Kültürü</button>
+  <div class="panel">Dumpling, hamurun içine et veya sebze konularak yapılan küçük paketlerdir. Çin’de “jiaozi”, Kore’de “mandu” olarak bilinir. Haşlanmış, kızartılmış veya buharda pişmiş çeşitleri vardır.</div>
+</div>
+
+<!-- 10. Fried Rice -->
+<div class="food-card">
+  <img src="https://i.ibb.co/LzRdnDcP/LzRdnDcP.jpg" alt="Fried Rice">
+  <div class="card-inner"><div><p class="food-title">Fried Rice</p><p class="food-sub">Çin / Pilav</p></div><div class="qr-placeholder"><small>QR</small></div></div>
+  <button class="accordion">Yemeğin Kültürü</button>
+  <div class="panel">Fried rice, yani kızarmış pilav, Çin mutfağının en yaygın yemeklerinden biridir. Önceden pişirilmiş pirinç, sebze, yumurta ve etlerle wok tavasında hızlıca kavrulur.</div>
+</div>
+
+<!-- 11. Karidesli Pad Thai -->
+<div class="food-card">
+  <img src="https://i.ibb.co/0yJDwfCP/0yJDwfCP.jpg" alt="Pad Thai">
+  <div class="card-inner"><div><p class="food-title">Karidesli Pad Thai</p><p class="food-sub">Tayland / Noodle</p></div><div class="qr-placeholder"><small>QR</small></div></div>
+  <button class="accordion">Yemeğin Kültürü</button>
+  <div class="panel">Pad Thai, Tayland mutfağının popüler sokak yemeklerinden biridir. Pirinç eriştesi, karides, tofu, yumurta ve yer fıstığı ile hazırlanır. Tatlı-ekşi-acı dengesi ile dikkat çeker.</div>
+</div>
+
+<!-- 12. Kimbap -->
+<div class="food-card">
+  <img src="https://i.ibb.co/84QG0bY1/84QG0bY1.jpg" alt="Kimbap">
+  <div class="card-inner"><div><p class="food-title">Kimbap</p><p class="food-sub">Kore / Rulo</p></div><div class="qr-placeholder"><small>QR</small></div></div>
+  <button class="accordion">Yemeğin Kültürü</button>
+  <div class="panel">Kimbap, deniz yosununa sarılmış pirinç ve çeşitli malzemelerden oluşur. Sebze, yumurta ve et çeşitleri ile hazırlanabilir ve genellikle pikniklerde tüketilir.</div>
+</div>
+
+<!-- 13. Kimchi -->
+<div class="food-card">
+  <img src="https://i.ibb.co/1Jpm06c9/1Jpm06c9.jpg" alt="Kimchi">
+  <div class="card-inner"><div><p class="food-title">Kimchi</p><p class="food-sub">Kore / Turşu</p></div><div class="qr-placeholder"><small>QR</small></div></div>
+  <button class="accordion">Yemeğin Kültürü</button>
+  <div class="panel">Kimchi, Kore mutfağının geleneksel yiyeceklerinden biridir. Genellikle lahana veya turptan yapılır ve fermente edilerek baharatlı bir lezzet kazanır.</div>
+</div>
+
+<!-- 14. Mandu -->
+<div class="food-card">
+  <img src="https://i.ibb.co/nMM1s4Js/nMM1s4Js.jpg" alt="Mandu">
+  <div class="card-inner"><div><p class="food-title">Mandu</p><p class="food-sub">Kore / Mantı</p></div><div class="qr-placeholder"><small>QR</small></div></div>
+  <button class="accordion">Yemeğin Kültürü</button>
+  <div class="panel">Mandu, Kore mantısıdır ve et veya sebze dolgulu hamurdan yapılır. Haşlanmış, buharda veya kızartılmış çeşitleri vardır.</div>
+</div>
+
+<!-- 15. Mango Sticky Rice -->
+<div class="food-card">
+  <img src="https://i.ibb.co/zVpnWWxD/zVpnWWxD.jpg" alt="Mango Sticky Rice">
+  <div class="card-inner"><div><p class="food-title">Mango Sticky Rice</p><p class="food-sub">Tayland / Tatlı</p></div><div class="qr-placeholder"><small>QR</small></div></div>
+  <button class="accordion">Yemeğin Kültürü</button>
+  <div class="panel">Mango Sticky Rice, yapışkan pirinç ve taze mango ile hazırlanır. Hindistancevizi sütü ile tatlandırılır ve Tayland’ın ünlü tatlılarından biridir.</div>
+</div>
+
+<!-- 16. Pekin Ördeği -->
+<div class="food-card">
+  <img src="https://i.ibb.co/B2nqW0JB/B2nqW0JB.jpg" alt="Pekin Ördeği">
+  <div class="card-inner"><div><p class="food-title">Pekin Ördeği</p><p class="food-sub">Çin / Ana Yemek</p></div><div class="qr-placeholder"><small>QR</small></div></div>
+  <button class="accordion">Yemeğin Kültürü</button>
+  <div class="panel">Pekin Ördeği, Çin mutfağının klasiklerinden biridir. Ördek özel yöntemlerle kızartılır ve ince lavaş ile birlikte hoisin sosu ve yeşil soğanla servis edilir.</div>
+</div>
+
+<!-- 17. Satay -->
+<div class="food-card">
+  <img src="https://i.ibb.co/CpgLM8NZ/CpgLM8NZ.jpg" alt="Satay">
+  <div class="card-inner">
+    <div>
+      <p class="food-title">Satay</p>
+      <p class="food-sub">Endonezya / Izgara</p>
+    </div>
+    <div class="qr-placeholder"><small>QR</small></div>
+  </div>
+  <button class="accordion">Yemeğin Kültürü</button>
+  <div class="panel">
+    Satay, Endonezya ve Malezya’da popüler bir sokak yemeğidir. Marine edilmiş etler şişe dizilir ve ızgarada pişirilir. Genellikle fıstık sosu ile servis edilir.
+  </div>
+</div>
+
+<!-- 18. Pho -->
+<div class="food-card">
+  <img src="https://i.ibb.co/jP4L9QQH/jP4L9QQH.jpg" alt="Pho">
+  <div class="card-inner">
+    <div>
+      <p class="food-title">Pho</p>
+      <p class="food-sub">Vietnam / Çorba</p>
+    </div>
+    <div class="qr-placeholder"><small>QR</small></div>
+  </div>
+  <button class="accordion">Yemeğin Kültürü</button>
+  <div class="panel">
+    Pho, Vietnam’ın ünlü noodle çorbasıdır. Genellikle et veya tavuk suyu ile hazırlanır ve taze otlar, limon, acı biber ile servis edilir.
+  </div>
+</div>
+
+<!-- 19. Okonomiyaki -->
+<div class="food-card">
+  <img src="https://i.ibb.co/yn69Twm6/yn69Twm6.jpg" alt="Okonomiyaki">
+  <div class="card-inner">
+    <div>
+      <p class="food-title">Okonomiyaki</p>
+      <p class="food-sub">Japonya / Pancake</p>
+    </div>
+    <div class="qr-placeholder"><small>QR</small></div>
+  </div>
+  <button class="accordion">Yemeğin Kültürü</button>
+  <div class="panel">
+    Okonomiyaki, Japonya’nın Osaka ve Hiroshima bölgelerine ait tuzlu pancake’lerdir. Lahana, et ve deniz ürünleri ile hazırlanır, özel sos ve mayonez ile servis edilir.
+  </div>
+</div>
+
+<!-- 20. Banh Mi -->
+<div class="food-card">
+  <img src="https://i.ibb.co/ThyPp4Ps/ThyPp4Ps.jpg" alt="Banh Mi">
+  <div class="card-inner">
+    <div>
+      <p class="food-title">Banh Mi</p>
+      <p class="food-sub">Vietnam / Sandviç</p>
+    </div>
+    <div class="qr-placeholder"><small>QR</small></div>
+  </div>
+  <button class="accordion">Yemeğin Kültürü</button>
+  <div class="panel">
+    Banh Mi, Fransız bageti ile Vietnam mutfağının birleşiminden doğan lezzetli bir sandviçtir. Çeşitli etler, turşu, maydanoz ve baharatlar ile hazırlanır.
+  </div>
+</div>
+</main>
+
+<script>
+const acc = document.getElementsByClassName("accordion");
+for (let i = 0; i < acc.length; i++) {
+  acc[i].addEventListener("click", function() {
+    this.classList.toggle("active");
+    const panel = this.nextElementSibling;
+    panel.style.display = (panel.style.display === "block") ? "none" : "block";
+  });
+}
+</script>
+</body>
+</html>
+
